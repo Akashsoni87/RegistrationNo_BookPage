@@ -1,0 +1,91 @@
+body {
+  background-color: beige;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  line-height: 1.5;
+  margin: 0;
+  color: #2b2b2b;
+}
+
+#site-header {
+  background-color: rgb(60, 40, 100);
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+h1 {
+  font-size: 3rem;
+  letter-spacing: 3px;
+  margin: 0;
+}
+
+h2 {
+  text-align: right;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+}
+
+section {
+  padding: 0 2rem;
+}
+
+.book-card {
+  display: inline-block;
+  vertical-align: top;
+  box-sizing: border-box;
+  width: 30%;
+  border: 3px dashed #3c2864;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 10px;
+}
+
+.book-card h3 {
+  color: darkslateblue;
+  margin-top: 0;
+}
+
+.price {
+  color: hsl(10, 80%, 40%);
+}
+
+.contact-list {
+  list-style-type: square;
+}
+
+.contact-list li {
+  margin-bottom: 10px;
+}
+
+.contact-list i,
+.book-card h3 i {
+  margin-right: 6px;
+}
+
+.actions {
+  margin: 1.5rem 0;
+}
+
+.btn {
+  padding: 0.6em 1.4em;
+  border: 2px solid #3c2864;
+  border-radius: 8px;
+  background-color: white;
+  color: #3c2864;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.btn:hover {
+  background-color: #3c2864;
+  color: white;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  margin-top: 1rem;
+  background-color: #e8dfc0;
+}
